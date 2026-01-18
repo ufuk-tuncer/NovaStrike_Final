@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>c:/Users/Asus/Desktop/Nova_Strike/Nova_Strike/Nova_Strike/Content/Background_Music.mp3</SourceFile>
+  <SourceTime>2026-01-09T17:16:40.0109411+03:00</SourceTime>
+  <DestFile>c:/Users/Asus/Desktop/Nova_Strike/Nova_Strike/Nova_Strike/Content/bin/DesktopGL/Background_Music.xnb</DestFile>
+  <DestTime>2026-01-16T22:10:19.9379949+03:00</DestTime>
+  <Importer>Mp3Importer</Importer>
+  <ImporterTime>2025-10-20T17:25:32+03:00</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2025-10-20T17:25:32+03:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>c:/Users/Asus/Desktop/Nova_Strike/Nova_Strike/Nova_Strike/Content/bin/DesktopGL/Background_Music.ogg</string>
+  </BuildOutput>
+</PipelineBuildEvent>
